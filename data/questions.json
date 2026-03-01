@@ -1,0 +1,415 @@
+{
+  "concepts": {
+    "newton_laws": {
+      "name": "Newton's Laws of Motion",
+      "normal": [
+        {
+          "id": "nl_n1",
+          "question": "What is Newton's First Law of Motion?",
+          "options": [
+            "An object at rest stays at rest unless acted upon by a force",
+            "Force equals mass times acceleration",
+            "Every action has an equal and opposite reaction",
+            "Energy is conserved in a closed system"
+          ],
+          "answer": 0,
+          "difficulty": "easy"
+        },
+        {
+          "id": "nl_n2",
+          "question": "According to Newton's Second Law, what happens when you double the force on an object?",
+          "options": [
+            "Acceleration stays the same",
+            "Acceleration doubles",
+            "Acceleration halves",
+            "Velocity doubles instantly"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "id": "nl_n3",
+          "question": "A 10 kg object is pushed with 20 N of force. What is its acceleration?",
+          "options": [
+            "0.5 m/s²",
+            "2 m/s²",
+            "200 m/s²",
+            "10 m/s²"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "id": "nl_n4",
+          "question": "Which law explains why a ball rolls forward when a bus stops suddenly?",
+          "options": [
+            "Newton's First Law (Inertia)",
+            "Newton's Second Law",
+            "Newton's Third Law",
+            "Law of Gravitation"
+          ],
+          "answer": 0,
+          "difficulty": "easy"
+        },
+        {
+          "id": "nl_n5",
+          "question": "Newton's Third Law states that forces always occur in:",
+          "options": [
+            "Triples",
+            "Single isolated forces",
+            "Equal and opposite pairs",
+            "Random directions"
+          ],
+          "answer": 2,
+          "difficulty": "easy"
+        }
+      ],
+      "adversarial": [
+        {
+          "id": "nl_a1",
+          "question": "A book rests on a table. The book pushes down on the table and the table pushes up on the book. These two forces are Newton's Third Law pair. True or False?",
+          "options": [
+            "True — these are the action-reaction pair",
+            "False — the reaction to the book's weight is the book pulling the Earth upward",
+            "True — all contact forces are Third Law pairs",
+            "False — the table force is due to Newton's First Law"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "perturbation_type": "concept_inversion",
+          "explanation": "Many students confuse normal force with the Third Law reaction. The actual reaction to gravity on the book is the book's gravitational pull on Earth."
+        },
+        {
+          "id": "nl_a2",
+          "question": "If action and reaction forces are always equal and opposite, why don't they cancel out and prevent all motion?",
+          "options": [
+            "They do cancel out — motion is an illusion",
+            "Because action-reaction pairs act on DIFFERENT objects, not the same object",
+            "Because one force is always slightly larger",
+            "Because friction breaks the symmetry"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "perturbation_type": "edge_case",
+          "explanation": "Classic adversarial probe — students who memorized F=ma often can't explain why Third Law doesn't prevent motion."
+        },
+        {
+          "id": "nl_a3",
+          "question": "An astronaut floating in space throws a wrench. What happens to the astronaut?",
+          "options": [
+            "Nothing — there is no gravity to create a reaction",
+            "The astronaut moves in the opposite direction",
+            "The astronaut spins in place",
+            "The wrench stops immediately due to no air"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "perturbation_type": "context_shift",
+          "explanation": "Shifting context to space tests whether students truly understand Newton's Third Law independent of gravity and friction."
+        },
+        {
+          "id": "nl_a4",
+          "question": "A 1 kg ball and a 1000 kg car collide. Which experiences the greater force during impact?",
+          "options": [
+            "The car experiences greater force",
+            "The ball experiences greater force",
+            "Both experience the same force",
+            "It depends on their speeds"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "perturbation_type": "concept_inversion",
+          "explanation": "Students often think the lighter object receives more force, but Newton's Third Law guarantees equal forces regardless of mass."
+        },
+        {
+          "id": "nl_a5",
+          "question": "An object moves at constant velocity on a frictionless surface. What is the NET force acting on it?",
+          "options": [
+            "A force in the direction of motion",
+            "Zero — no net force is needed for constant velocity",
+            "A small residual force maintains speed",
+            "Impossible — objects always decelerate"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "perturbation_type": "edge_case",
+          "explanation": "Tests deep understanding of First Law: constant velocity means zero net force."
+        }
+      ]
+    },
+    "photosynthesis": {
+      "name": "Photosynthesis",
+      "normal": [
+        {
+          "id": "ps_n1",
+          "question": "What is the primary purpose of photosynthesis?",
+          "options": [
+            "To break down glucose",
+            "To convert light energy into chemical energy (glucose)",
+            "To release oxygen only",
+            "To absorb heat from the sun"
+          ],
+          "answer": 1,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ps_n2",
+          "question": "Which organelle is responsible for photosynthesis?",
+          "options": [
+            "Mitochondria",
+            "Ribosome",
+            "Chloroplast",
+            "Nucleus"
+          ],
+          "answer": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ps_n3",
+          "question": "What are the reactants of photosynthesis?",
+          "options": [
+            "Glucose and oxygen",
+            "Carbon dioxide and water",
+            "Oxygen and water",
+            "Glucose and carbon dioxide"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ps_n4",
+          "question": "What pigment absorbs light in photosynthesis?",
+          "options": [
+            "Melanin",
+            "Hemoglobin",
+            "Chlorophyll",
+            "Carotene only"
+          ],
+          "answer": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ps_n5",
+          "question": "The light-dependent reactions occur in which structure?",
+          "options": [
+            "Stroma",
+            "Thylakoid membranes",
+            "Cell wall",
+            "Cytoplasm"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        }
+      ],
+      "adversarial": [
+        {
+          "id": "ps_a1",
+          "question": "If a plant is kept in green light only, what happens to photosynthesis?",
+          "options": [
+            "It increases because plants are green",
+            "It dramatically decreases because chlorophyll REFLECTS green light",
+            "It stays the same — light color doesn't matter",
+            "The plant switches to a different pigment automatically"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "perturbation_type": "concept_inversion",
+          "explanation": "Students who memorize 'chlorophyll absorbs light' often don't realize it reflects green — the very color of the plant."
+        },
+        {
+          "id": "ps_a2",
+          "question": "Do plants perform cellular respiration?",
+          "options": [
+            "No — only animals do respiration; plants do photosynthesis",
+            "Yes — plants do BOTH photosynthesis and cellular respiration",
+            "Only at night when there's no sunlight",
+            "Only roots do respiration; leaves only do photosynthesis"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "perturbation_type": "concept_inversion",
+          "explanation": "A very common misconception: students think photosynthesis replaces respiration in plants."
+        },
+        {
+          "id": "ps_a3",
+          "question": "A plant in a sealed container with unlimited light eventually dies. Why?",
+          "options": [
+            "Too much oxygen poisons it",
+            "It runs out of CO₂ since it cannot get more from outside",
+            "Light damages the chloroplasts over time",
+            "Plants cannot survive in sealed containers regardless"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "perturbation_type": "edge_case",
+          "explanation": "Tests understanding that CO₂ is a required input; unlimited light alone is insufficient."
+        },
+        {
+          "id": "ps_a4",
+          "question": "If oxygen is a 'waste product' of photosynthesis, where does the oxygen atom in O₂ actually come from?",
+          "options": [
+            "From CO₂ (carbon dioxide)",
+            "From H₂O (water) — via photolysis",
+            "From glucose being broken down",
+            "From the air surrounding the leaf"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "perturbation_type": "edge_case",
+          "explanation": "Most students assume O₂ comes from CO₂, but isotope tracing shows it comes from water."
+        },
+        {
+          "id": "ps_a5",
+          "question": "Can photosynthesis occur with artificial light (e.g., LED)?",
+          "options": [
+            "No — only natural sunlight drives photosynthesis",
+            "Yes — any light with the correct wavelengths can drive photosynthesis",
+            "Only UV light works for photosynthesis",
+            "Artificial light only works for the dark reactions"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "perturbation_type": "context_shift",
+          "explanation": "Tests if students understand photosynthesis depends on wavelength, not the source being 'the sun'."
+        }
+      ]
+    },
+    "machine_learning_basics": {
+      "name": "Machine Learning Basics",
+      "normal": [
+        {
+          "id": "ml_n1",
+          "question": "What is overfitting in machine learning?",
+          "options": [
+            "Model performs well on training data but poorly on unseen data",
+            "Model performs poorly on all data",
+            "Model takes too long to train",
+            "Model has too few parameters"
+          ],
+          "answer": 0,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ml_n2",
+          "question": "What does a loss function measure?",
+          "options": [
+            "The speed of training",
+            "How well the model's predictions match the actual values",
+            "The number of parameters",
+            "The size of the dataset"
+          ],
+          "answer": 1,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ml_n3",
+          "question": "Which technique splits data into training and testing sets?",
+          "options": [
+            "Gradient descent",
+            "Backpropagation",
+            "Train-test split / Cross-validation",
+            "Data augmentation"
+          ],
+          "answer": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": "ml_n4",
+          "question": "What is the purpose of gradient descent?",
+          "options": [
+            "To split data into batches",
+            "To minimize the loss function iteratively",
+            "To normalize features",
+            "To remove outliers"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "id": "ml_n5",
+          "question": "What is a hyperparameter?",
+          "options": [
+            "A parameter learned during training",
+            "A parameter set before training begins (e.g., learning rate)",
+            "The output of the model",
+            "The weight of a neuron"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        }
+      ],
+      "adversarial": [
+        {
+          "id": "ml_a1",
+          "question": "A model achieves 99% training accuracy and 98% test accuracy. Is it overfitting?",
+          "options": [
+            "Yes — 99% training accuracy always means overfitting",
+            "No — the small train-test gap suggests good generalization",
+            "Cannot determine without knowing the dataset size",
+            "Yes — any accuracy above 95% is suspicious"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "perturbation_type": "edge_case",
+          "explanation": "Students often equate high training accuracy with overfitting, ignoring the train-test gap."
+        },
+        {
+          "id": "ml_a2",
+          "question": "Adding more features to a model always improves performance. True or False?",
+          "options": [
+            "True — more information is always better",
+            "False — irrelevant features can hurt performance (curse of dimensionality)",
+            "True — but only for deep learning models",
+            "False — more features always cause overfitting"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "perturbation_type": "concept_inversion",
+          "explanation": "Tests understanding of the curse of dimensionality and feature relevance."
+        },
+        {
+          "id": "ml_a3",
+          "question": "Your model has high bias and low variance. What should you do?",
+          "options": [
+            "Add more regularization",
+            "Use a simpler model",
+            "Increase model complexity or add features",
+            "Reduce the training data"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "perturbation_type": "context_shift",
+          "explanation": "High bias = underfitting. Students who memorize 'regularization prevents overfitting' may incorrectly apply it here."
+        },
+        {
+          "id": "ml_a4",
+          "question": "A model trained on data from 2020 performs poorly on 2025 data. The model hasn't changed. Why?",
+          "options": [
+            "The model has degraded over time",
+            "The underlying data distribution has shifted (data/concept drift)",
+            "The loss function expired",
+            "Neural networks lose accuracy after 3 years"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "perturbation_type": "context_shift",
+          "explanation": "Tests understanding of data drift — a real-world concept often absent from textbook learning."
+        },
+        {
+          "id": "ml_a5",
+          "question": "You shuffle your dataset before splitting into train/test. Your friend doesn't shuffle. Who gets more reliable evaluation?",
+          "options": [
+            "It doesn't matter — splitting is splitting",
+            "You do — shuffling prevents ordering bias in the split",
+            "Your friend — keeping order preserves temporal patterns",
+            "Neither — you should always use cross-validation instead"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "perturbation_type": "edge_case",
+          "explanation": "Tests understanding of data leakage and evaluation methodology."
+        }
+      ]
+    }
+  }
+}
